@@ -36,7 +36,7 @@ sdev_vscode_workspaces:
 sdev_colima_networks:
   - { id: 'studio', args: '--cpu 4 --memory 4' }
 sdev_docker_images:
-  - { id: 'studio', image: 'cliffano/studio', env_file: '/tmp/stage/.env', home_dir: 'root', entrypoint: '/bin/bash' }
+  - { id: 'studio', image: 'cliffano/studio', colima_id: 'studio', env_file: '/tmp/stage/.env', home_dir: 'root', entrypoint: '/bin/bash' }
 sdev_homebrew_packages_extra:
   - 1password-cli
 sdev_homebrew_cask_apps_extra:
