@@ -260,19 +260,19 @@ TASK [cliffano.studio_dev : Ensure global node packages are installed] *********
 changed: [localhost] => (item=repoman)
 
 TASK [cliffano.studio_dev : Pull Docker images] ********************************
-changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Docker run aliases] ****************************
-changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Docker attach aliases] *************************
-changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Docker one-off run aliases] ********************
-changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+changed: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Colima aliases] ********************************
-changed: [localhost] => (item=studio)
+changed: [localhost] => (item={'id': 'studio', 'args': '--cpu 4 --memory 4'})
 
 PLAY RECAP *********************************************************************
 localhost                  : ok=45   changed=37   unreachable=0    failed=0    skipped=26   rescued=0    ignored=0
@@ -535,29 +535,29 @@ TASK [cliffano.studio_dev : Ensure global node packages are installed] *********
 ok: [localhost] => (item=repoman)
 
 TASK [cliffano.studio_dev : Pull Docker images] ********************************
-ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Docker run aliases] ****************************
-ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Docker attach aliases] *************************
-ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Docker one-off run aliases] ********************
-ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
+ok: [localhost] => (item={'id': 'studio', 'image': 'cliffano/studio', 'colima_id': 'studio', 'env_file': '/tmp/stage/.env', 'home_dir': 'root', 'entrypoint': '/bin/bash'})
 
 TASK [cliffano.studio_dev : Set Colima aliases] ********************************
-ok: [localhost] => (item=studio)
+ok: [localhost] => (item={'id': 'studio', 'args': '--cpu 4 --memory 4'})
 
 PLAY RECAP *********************************************************************
 localhost                  : ok=41   changed=0    unreachable=0    failed=0    skipped=30   rescued=0    ignored=0
 
 ============================= test session starts ==============================
-platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0
+platform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0
 rootdir: /
-plugins: testinfra-10.2.2
+plugins: testinfra-10.2.2, platformdirs-4.14.9
 collected 24 items
 
 tests/test_defaults.py ........................                          [100%]
 
-============================== 24 passed in 9.68s ==============================
+============================== 24 passed in 8.21s ==============================
