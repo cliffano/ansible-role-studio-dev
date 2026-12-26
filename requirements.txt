@@ -102,7 +102,7 @@ pytest==9.2.0
     # via
     #   -r requirements.in
     #   pytest-testinfra
-pytest-testinfra==10.2.2
+pytest-testinfra==11.0.0
     # via -r requirements.in
 pytokens==0.4.1
     # via black
