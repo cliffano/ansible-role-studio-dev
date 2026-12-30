@@ -6,6 +6,7 @@ git_aliases:
   gcp: 'git cherry-pick'
   gcpc: 'git cherry-pick --continue'
   gco: 'git checkout'
+  gcob: 'git checkout -b'
   gcom: 'git checkout main'
   gd: 'git diff'
   gl3: 'git log -3'

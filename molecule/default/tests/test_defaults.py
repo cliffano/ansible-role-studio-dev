@@ -123,6 +123,7 @@ def test_git_aliases(host):
     assert git_aliases_file.is_file
     assert git_aliases_file.mode == 0o644
     assert "alias gaa='git add -A'" in git_aliases_file.content_string
+    assert "alias gcob='git checkout -b'" in git_aliases_file.content_string
     assert "alias gta='git tag -a'" in git_aliases_file.content_string
 
 def test_gpg_agent_conf(host):
